@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">C39B</string>
+    <string name="title_activity_spotify">SpotifyActivity</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="title_activity_dashboard">DashboardActivity</string>
+    <string name="title_activity_registration">RegistrationActivity</string>
+    <string name="title_activity_add_product">AddProductActivity</string>
+    <string name="title_activity_calculator">CalculatorActivity</string>
+</resources>
